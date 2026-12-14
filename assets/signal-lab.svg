@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="366" viewBox="0 0 1000 366" role="img" aria-labelledby="title description">
+  <title id="title">Satwik Ojha</title>
+  <desc id="description">AI and ML developer focused on speech AI, real-time avatars, and agents. An animated processor floats over a circuit board.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0c1524"/>
+      <stop offset="1" stop-color="#090f1a"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#166574" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#0a1422" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#23485d"/>
+      <stop offset="1" stop-color="#101f33"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#6ae8f5"/>
+      <stop offset="1" stop-color="#dafcff"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#7594ad" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="998" height="364" rx="24"/>
+    </clipPath>
+  </defs>
+  <style>
+    .chip { animation: float 5.5s ease-in-out infinite; }
+    .signal { animation: pulse 2.8s ease-in-out infinite; }
+    .track { animation: trace 13s linear infinite; }
+    @keyframes float { 50% { transform: translateY(-10px); } }
+    @keyframes pulse { 50% { opacity: .28; } }
+    @keyframes trace { to { stroke-dashoffset: -176px; } }
+    @media (prefers-reduced-motion: reduce) {
+      .chip, .signal, .track { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="366" fill="url(#base)"/>
+    <ellipse cx="760" cy="184" rx="282" ry="215" fill="url(#halo)"/>
+    <rect x="500" width="500" height="366" fill="url(#grid)"/>
+    <path d="M0 298H440l36 36h103M0 309H418l25 25m496-320-28 28h-61l-19 19H716M920 322h80M932 334h68"
+          fill="none" stroke="#20374a" stroke-width="1.5"/>
+    <path d="M54 0H200l22 22h99M0 73h31m919 8v-23h50" fill="none" stroke="#253f53"/>
+
+    <g transform="translate(65 86)">
+      <path d="M0 12h8l4-9 6 18 5-9h8" fill="none" stroke="#77e5f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="46" y="17" fill="#9ae6ee" font-family="ui-monospace, Consolas, monospace" font-size="18" letter-spacing="3">SIGNAL LAB</text>
+      <text x="-4" y="106" fill="#f3f8ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-weight="750" font-size="76" letter-spacing="-3">Satwik Ojha</text>
+      <text y="155" fill="#a5c9db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="500">AI / ML developer</text>
+      <text y="202" fill="#d2e3ef" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21">Speech AI · Real-time avatars · Agents</text>
+    </g>
+
+    <!-- Board, circuit traces, and floating processor. -->
+    <g transform="translate(740 192)">
+      <path d="M-181 37-28-50 172 16 32 109Z" fill="#090f1b" stroke="#20384f" stroke-width="2"/>
+      <path d="M-181 30-28-53 172 16 32 99Z" fill="#102334" stroke="#355e71" stroke-width="1.5"/>
+      <path d="M-157 31-27-42 146 17 31 86Z" fill="url(#grid)" stroke="#274759"/>
+      <path d="M-152 28l36 12 41-23 28 9 25-15m-87 55 31-18 33 11 33-19m55 47 20-12-30-10 28-16 25 8 54-30m-165-65 48 17-15 9 46 16 29-17 63 21"
+            fill="none" stroke="#54869c" stroke-width="2"/>
+      <path class="track" d="M-152 28l36 12 41-23 28 9 25-15m-87 55 31-18 33 11 33-19m55 47 20-12-30-10 28-16 25 8 54-30m-165-65 48 17-15 9 46 16 29-17 63 21"
+            fill="none" stroke="#99f4ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 79"/>
+      <g fill="#67cfdc">
+        <circle cx="-152" cy="28" r="3"/><circle cx="-109" cy="66" r="3"/><circle cx="114" cy="27" r="3"/>
+        <circle cx="43" cy="87" r="3"/><circle cx="-25" cy="-38" r="3"/>
+      </g>
+      <path d="M-70-2 6-42 85-12 9 31Z" fill="#64dce5" fill-opacity=".16"/>
+      <path d="M-70-2v-54M85-12v-54M9 31v-54" fill="none" stroke="#6bdfe9" stroke-opacity=".4" stroke-dasharray="3 6"/>
+
+      <g class="chip">
+        <path d="M-83-69 1-113 95-81v17L10-14-83-49Z" fill="#121e2d" stroke="#5f9bae" stroke-width="1.5"/>
+        <path d="M-83-69 10-34 95-81v17L10-14-83-49Z" fill="#142c3e"/>
+        <path d="M10-34v20m-93-35 93 35 85-50" fill="none" stroke="#65a9b8" stroke-width="1.5"/>
+        <path d="M-83-69 1-113 95-81 10-34Z" fill="url(#metal)" stroke="#a2e2e7" stroke-width="1.5"/>
+        <path d="M-62-70 1-103 74-79 10-44Z" fill="#12273c" stroke="#3a7188"/>
+        <path d="M-34-72 2-92 45-77 9-56Z" fill="#85f1ff" fill-opacity=".25" stroke="#78edf8"/>
+        <path d="M-21-73-8-68 5-78 14-74 28-81" fill="none" stroke="url(#screen)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-62-57v7m14-2v7m14-2v7m14-2v7m14-2v7m45-22v7m13-14v7m13-14v7m12-14v7" stroke="#70c9d3" stroke-width="2"/>
+        <path class="signal" d="M-74-65 1-104 85-76m-136 5 13-7m55 34 15-8" fill="none" stroke="#aff8f9" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <g fill="#ffad88">
+        <circle class="signal" cx="-122" cy="-60" r="3"/>
+        <circle cx="132" cy="-42" r="2.5"/>
+        <circle class="signal" cx="106" cy="73" r="2.5"/>
+      </g>
+      <path d="M-158-33v-15h15m265-75h15v15M-126 86v15h15m254-8h15V78" fill="none" stroke="#78a4b5" stroke-opacity=".6"/>
+    </g>
+    <path d="M65 326h37m9 0h4m9 0h4" stroke="#ffae89" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <rect x="1" y="1" width="998" height="364" rx="24" fill="none" stroke="#33485d" stroke-width="2"/>
+</svg>

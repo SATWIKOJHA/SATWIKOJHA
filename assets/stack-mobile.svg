@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="219" viewBox="0 0 420 219" role="img" aria-labelledby="title">
+  <title id="title">Tech stack</title>
+  <rect x="1" y="1" width="418" height="217" rx="16" fill="#0c1524" stroke="#33485d" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="22" y="37" fill="#edf6ff" font-size="25" font-weight="700">Tech stack</text>
+    <g fill="#112235" stroke="#29495b">
+      <rect x="18" y="53" width="384" height="42" rx="9"/>
+      <rect x="18" y="104" width="384" height="42" rx="9"/>
+      <rect x="18" y="155" width="384" height="42" rx="9"/>
+    </g>
+    <g fill="#a9f1f5" font-size="20" font-weight="650">
+      <text x="31" y="81">Backend</text>
+      <text x="31" y="132">Speech &amp; ML</text>
+      <text x="31" y="183">Interfaces</text>
+    </g>
+    <g fill="#d1dfeb" font-size="18">
+      <text x="169" y="81">Python · FastAPI</text>
+      <text x="169" y="132">Whisper · PyTorch · FFmpeg</text>
+      <text x="169" y="183">React · PyQt</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+name: Refresh contribution city
+
+on:
+  schedule:
+    - cron: "23 18 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/contribution-city.yml
+      - scripts/render_contribution_city.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-city
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
+      - name: Regenerate chart
+        env:
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: python3 scripts/render_contribution_city.py "$PROFILE_OWNER"
+      - name: Publish if the contribution data changed
+        run: |
+          if git diff --quiet -- assets/contribution-city.svg; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/contribution-city.svg
+          git commit -m "Refresh contribution city"
+          git push origin HEAD:main

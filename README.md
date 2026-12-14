@@ -1,31 +1,39 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f7178d9b-5100-4678-b7ad-050b8c93b557">
+  <img src="./assets/signal-lab.svg" width="100%" alt="Satwik Ojha, AI and ML developer. Speech AI, real-time avatars, and agents.">
 </p>
-<h1 align="center">
-  Hi there! 👋 I'm Satwik Ojha
-</h1>
 
-<h3 align="center">"Turning imagination into intelligence — one model at a time 🤖✨"</h3>
+## What I build
 
-<img src="https://github.com/user-attachments/assets/9ef85aba-a7b8-4120-acf8-d903a1831c6f" alt="voxel" align="right" height=400>
+I'm Satwik Ojha, an AI/ML developer working on speech systems and real-time AI applications. I build datasets for text-to-speech and speech recognition, streaming video bots, and automation with LLMs.
 
-### 🫣 About Me  
-I'm a **Passionate AI/ML Developer** with hands-on experience in creating **TTS (Text-to-Speech)** and **ASR (Automatic Speech Recognition)** datasets, as well as building **Live VideoBots** and advanced **AI automation pipelines**.  
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+    <img src="./assets/stack.svg" width="100%" alt="Tech stack. Python and FastAPI for backend. Whisper, PyTorch, and FFmpeg for speech and ML. React and PyQt for interfaces.">
+  </picture>
+</p>
 
-- 🔥 Skilled in **Python, Deep Learning, and Web Technologies**, I focus on building scalable and production-ready AI solutions.  
-- 🧠 Experienced in developing **AI-driven tools**, **speech processing systems**, and **custom dataset pipelines** for large-scale voice and transcription models.  
-- 🎨 I’m passionate about **AI/ML innovation**, constantly exploring cutting-edge technologies like **LLMs**, **WhisperX**, and **Real-Time AI Avatars**.  
-- 🛠️ Previously worked with **PyQt**, **React**, and **Chrome Extensions** for UI/UX and backend integrations.  
-- 🤖 Actively experimenting with **agents, automation systems**, and **real-time generative AI applications**.  
+## Featured projects
 
-### 📬 Connect with Me  
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[Real-Time VideoBot](https://github.com/SATWIKOJHA/realtime_VideoBot)** | Streams a talking avatar as speech is generated and lips are synced. | Python, FastAPI, Piper TTS, Wav2Lip |
+| **[Speech Transcription & Diarization](https://github.com/SATWIKOJHA/transcribe-and-diarize-youtube-video-with-script)** | Turns YouTube audio into timestamped, speaker-labeled transcripts. | Python, Whisper, pyannote.audio |
+| **[RAG & Web Chatbot](https://github.com/SATWIKOJHA/Chatbot-with-RAG-and-WebScrapping)** | Experiments with retrieval and web content for a Gemini-powered chatbot. | Gemini, React, TypeScript |
+| **[FolioForge](https://github.com/SATWIKOJHA/folioforge-pdf-workbench)** | A browser workbench for merging, splitting, compressing, rotating, and extracting PDF pages. | JavaScript, Node.js, PyMuPDF |
 
-<a href="https://www.linkedin.com/in/satwik-ojha-8732b81a5/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40">
-</a>
-<a href="https://leetcode.com/u/Satwik_Ojha_/">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" width="40" height="40">
-</a>
+[Browse all repositories →](https://github.com/SATWIKOJHA?tab=repositories)
 
-#### ✉️ Email: [ojhasatwik@gmail.com](mailto:ojhasatwik@gmail.com)
+## GitHub activity
 
+Each tile is a day from my public GitHub calendar. Taller blocks show more activity.
+
+<p align="center">
+  <a href="https://github.com/SATWIKOJHA#js-contribution-activity-description">
+    <img src="./assets/contribution-city.svg" width="100%" alt="Isometric view of my GitHub contribution calendar for the past year.">
+  </a>
+</p>
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/satwik-ojha-8732b81a5/) · [Hugging Face](https://huggingface.co/ojhasatwik) · [LeetCode](https://leetcode.com/u/Satwik_Ojha_/) · [Email](mailto:ojhasatwik@gmail.com)

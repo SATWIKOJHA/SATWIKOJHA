@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="206" viewBox="0 0 1000 206" role="img" aria-labelledby="title">
+  <title id="title">Tech stack</title>
+  <rect x="1" y="1" width="998" height="204" rx="22" fill="#0c1524" stroke="#33485d" stroke-width="2"/>
+  <text x="35" y="49" fill="#edf6ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="30" font-weight="700">Tech stack</text>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <g transform="translate(34 73)">
+      <rect width="302" height="100" rx="13" fill="#112235" stroke="#29495b"/>
+      <g transform="translate(24 27)" fill="none" stroke="#86eaf3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m0 0 7 6-7 6m13 0h11"/>
+      </g>
+      <text x="61" y="44" fill="#a9f1f5" font-size="23" font-weight="650">Backend</text>
+      <text x="24" y="77" fill="#d1dfeb" font-size="21">Python · FastAPI</text>
+    </g>
+    <g transform="translate(349 73)">
+      <rect width="302" height="100" rx="13" fill="#112235" stroke="#29495b"/>
+      <path d="M24 34h5l4-8 5 16 5-11 3 3h5" fill="none" stroke="#86eaf3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="61" y="44" fill="#a9f1f5" font-size="23" font-weight="650">Speech &amp; ML</text>
+      <text x="24" y="77" fill="#d1dfeb" font-size="21">Whisper · PyTorch · FFmpeg</text>
+    </g>
+    <g transform="translate(664 73)">
+      <rect width="302" height="100" rx="13" fill="#112235" stroke="#29495b"/>
+      <g fill="none" stroke="#86eaf3" stroke-width="2">
+        <rect x="24" y="25" width="25" height="18" rx="3"/>
+        <path d="M24 30h25m-16 5-2 2 2 2m7-4 2 2-2 2"/>
+      </g>
+      <text x="61" y="44" fill="#a9f1f5" font-size="23" font-weight="650">Interfaces</text>
+      <text x="24" y="77" fill="#d1dfeb" font-size="21">React · PyQt</text>
+    </g>
+  </g>
+</svg>
