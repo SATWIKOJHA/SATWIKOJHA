@@ -65,6 +65,5 @@
 
 **See you on the next mission.** 🍥
 
-<sub>Layout inspiration and chibi animations from <a href="https://github.com/Meghamittal0920/Meghamittal0920">Megha Mittal’s profile</a>.</sub>
 
 </div>
